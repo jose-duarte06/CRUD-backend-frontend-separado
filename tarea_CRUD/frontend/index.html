@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gestión de Alumnos</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 30px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+    th, td { border: 1px solid #ccc; padding: 10px; text-align: center; }
+    th { background-color: #f2f2f2; }
+    form { margin-bottom: 30px; }
+    input, button { margin: 5px; padding: 8px; }
+  </style>
+</head>
+<body>
+  <center>
+    <h1 style="font-size: 60px; color: rgb(235, 153, 1);">Gestión de Alumnos</h1>
+    <hr>
+    <br>
+  </center>
+
+    <!-- Formulario para agregar / editar -->
+    <form id="form-alumno" autocomplete="off">
+      <label for="nombre">Nombre:</label>
+      <br>
+      <input type="text" id="nombre" required>
+      <br>
+
+      <label for="apellido">Apellido:</label>
+      <br>
+      <input type="text" id="apellido" required>
+      <br>
+
+      <label for="edad">Edad:</label>
+      <br>
+      <input type="number" id="edad" required>
+      <br>
+
+      <label for="curso">Curso:</label>
+      <br>
+      <input type="text" id="curso" required>
+      <br>
+
+      <button id="btn-submit" type="submit">Guardar</button>
+      <button id="btn-cancelar" type="button" style="display:none;">Cancelar edición</button>
+    </form>
+    <center>
+    <!-- Tabla de alumnos -->
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Nombre</th>
+          <th>Apellido</th>
+          <th>Edad</th>
+          <th>Curso</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody id="tabla-alumnos">
+        <!-- Aquí se insertarán los alumnos con JS -->
+      </tbody>
+    </table>
+
+    <!-- Enlace a tu JS -->
+    <script src="app.js"></script>
+  </center>
+</body>
+</html>
